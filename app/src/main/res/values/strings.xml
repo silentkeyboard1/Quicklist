@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quicklist</string>
+
+    <string name="tab_ingredients">Ingredients</string>
+    <string name="tab_shopping">Shopping</string>
+
+    <string name="tag_dry">Dry</string>
+    <string name="tag_chilled">Chilled</string>
+    <string name="tag_frozen">Frozen</string>
+
+    <string name="search_hint">Search ingredients</string>
+    <string name="clear_search">Clear search</string>
+    <string name="add_ingredient">New ingredient</string>
+    <string name="edit_ingredient">Edit ingredient</string>
+    <string name="name_label">Name</string>
+    <string name="storage_label">Storage</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="error_name_empty">Please enter a name</string>
+    <string name="error_name_exists">This ingredient already exists</string>
+
+    <string name="add_to_list">Add %1$s to shopping list</string>
+    <string name="quantity_badge">%1$d×</string>
+    <string name="increase">Increase quantity</string>
+    <string name="decrease">Decrease quantity</string>
+    <string name="ingredient_deleted">%1$s deleted</string>
+
+    <string name="in_the_cart">In the cart</string>
+    <string name="done_section">Done</string>
+    <string name="clear_list">Clear list</string>
+    <string name="list_cleared">Shopping list cleared</string>
+
+    <string name="empty_ingredients_title">No ingredients yet</string>
+    <string name="empty_ingredients_text">Tap + to add the things you buy regularly.</string>
+    <string name="no_results_title">No matches</string>
+    <string name="add_query">Add “%1$s”</string>
+    <string name="empty_shopping_title">Your list is empty</string>
+    <string name="empty_shopping_text">Add ingredients with + and they show up here, sorted for your route through the store.</string>
+    <string name="go_to_ingredients">Go to ingredients</string>
+</resources>
