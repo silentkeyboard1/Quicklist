@@ -1,6 +1,6 @@
 # Quicklist
 
-<imag src="images/QL_preview.jpg" width="600" alt="Quicklist Preview">
+<img src="images/QL_preview.jpg" width="100%" alt="Quicklist Preview">
 
 A shopping list built on a fixed list of ingredients. Every ingredient has a storage tag (Dry, Chilled, Frozen).
 The shopping list is sorted automatically in that order, so chilled and frozen goods go into the cart last.
